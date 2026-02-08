@@ -1,0 +1,21 @@
+distribution,size,Randomized QS,Deterministic QS
+Random,100,0.0782,0.0568
+Random,500,0.4183,0.3337
+Random,1000,0.8716,0.7339
+Random,5000,4.879,3.8945
+Random,10000,8.6021,7.1143
+Sorted,100,0.0568,0.1305
+Sorted,500,0.293,2.233
+Sorted,1000,0.6625,8.6426
+Sorted,5000,3.6851,210.5797
+Sorted,10000,8.0773,868.744
+Reverse-Sorted,100,0.0513,0.187
+Reverse-Sorted,500,0.2883,4.1165
+Reverse-Sorted,1000,0.6222,15.8201
+Reverse-Sorted,5000,3.7076,388.548
+Reverse-Sorted,10000,7.6388,1593.4558
+Repeated,100,0.0922,0.0734
+Repeated,500,1.438,1.3257
+Repeated,1000,5.1551,4.9669
+Repeated,5000,116.6348,114.695
+Repeated,10000,456.0354,460.2014
