@@ -9,7 +9,6 @@ This repo has my code and write-up for Assignment 3. The two main topics are Ran
 ├── quicksort_analysis.py            # sorting comparison + timing + plots
 ├── hash_chaining.py                 # hash table implementation + benchmarks + plots
 ├── test_algorithms.py               # 52 unit tests across both implementations
-├── Assignment_Report.md             # full analysis write-up
 ├── README.md
 └── results/                         # auto-generated when you run the scripts
     ├── quicksort_results.csv
@@ -78,4 +77,4 @@ Randomized quicksort ran in O(n log n) time on every input type I tried. At n=10
 
 The hash table kept all operations close to O(1) as long as the load factor stayed below 0.75 through dynamic resizing. Pushing the load factor higher made the max chain lengths grow (from about 2 at α=0.5 up to about 4 at α=3.0), though search and delete times at n=1,000 were still pretty flat. I'd expect a more visible gap at much larger input sizes.
 
-The full analysis with tables, plots, and theoretical discussion is in Assignment_Report.md.
+The full analysis with tables, plots, and theoretical discussion is in Analysis Report document
